@@ -1,0 +1,12 @@
+{
+  "name": "curiosity-museum",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A museum of interactive exhibits where you learn by playing.",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "start": "node serve.js",
+    "test": "node --test"
+  }
+}
