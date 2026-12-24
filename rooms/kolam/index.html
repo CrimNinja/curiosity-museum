@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The kolam floor · Curiosity museum</title>
+<meta name="description" content="Loop one line around every dot, and find out which kolams are knots.">
+<link rel="icon" href="../../favicon.svg">
+<link rel="stylesheet" href="../../css/museum.css">
+<link rel="stylesheet" href="room.css">
+</head>
+<body>
+<header class="sign"></header>
+<main>
+  <section class="exhibit wrap">
+    <div class="intro">
+      <h1>The kolam floor</h1>
+      <p>Each morning across Tamil Nadu, people draw looping lines of rice flour around a grid of dots. The most admired use a single line that ends where it began. Tap any place where lines cross to change it.</p>
+    </div>
+    <div class="play">
+      <div class="floor">
+        <svg id="kolam" role="group" aria-label="Kolam. Each crossing is a button."></svg>
+      </div>
+      <div class="side">
+        <div aria-live="polite" class="reading"><p id="count"></p><p id="knot"></p></div>
+        <div class="sizes">
+          <div class="step"><span id="rows-l">Rows</span><button class="ghost" data-step="rows,-1" aria-label="Fewer rows">−</button><output id="rows"></output><button class="ghost" data-step="rows,1" aria-label="More rows">+</button></div>
+          <div class="step"><span>Columns</span><button class="ghost" data-step="cols,-1" aria-label="Fewer columns">−</button><output id="cols"></output><button class="ghost" data-step="cols,1" aria-label="More columns">+</button></div>
+        </div>
+        <div class="row">
+          <button id="pour" type="button">Draw it</button>
+          <button id="undo" type="button" class="ghost">Undo</button>
+          <button id="reset" type="button" class="ghost">Reset</button>
+          <button id="diamond" type="button" aria-pressed="false">Diamond</button>
+        </div>
+        <div class="chart">
+          <h3>Loops needed by each grid you’ve tried</h3>
+          <div id="chart" role="table" aria-label="Loops needed, by rows and columns"></div>
+          <p class="quiet">Tap a square to try that grid.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="finds"><div class="wrap"><h2>Things to find</h2><ul class="quests"></ul></div></section>
+  <section class="home-again"><div class="wrap">
+    <div><h2>Try it on a real floor</h2><p>Chalk a grid of 3 by 4 dots and draw it together, one person tracing while the other calls “cross” or “turn”. Then try 3 by 3 and see who notices first that the line comes home too early.</p></div>
+    <div><h2>A question to ask aloud</h2><p>“If I tied this in rope and pulled, would it fall open?” Let everyone vote before anyone pulls. A mathematician’s knot is exactly this: a rope whose two ends are joined.</p></div>
+  </div></section>
+</main>
+<footer class="foot"></footer>
+<script type="module" src="room.js"></script>
+</body>
+</html>
