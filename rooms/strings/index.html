@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The long string · Curiosity museum</title>
+<meta name="description" content="Pull a guitar string, watch it a hundred times slower, and find the fractions inside music.">
+<link rel="icon" href="../../favicon.svg">
+<link rel="stylesheet" href="../../css/museum.css">
+<link rel="stylesheet" href="room.css">
+</head>
+<body>
+<header class="sign"></header>
+<main>
+  <section class="exhibit wrap">
+    <div class="intro">
+      <h1>The long string</h1>
+      <p>Pull the string anywhere and let go. You’ll hear it at full speed and see it a hundred times slower. Slide the brass finger to shorten it.</p>
+    </div>
+    <div class="neck"><canvas id="string" role="img" aria-label="A guitar string. Use the sliders below to play it from the keyboard."></canvas></div>
+    <div class="sliders">
+      <label>Finger<input id="finger" type="range" min="0" max="0.7" step="0.001" value="0"></label>
+      <label>Where to pluck<input id="where" type="range" min="0.04" max="0.96" step="0.01" value="0.22"></label>
+      <button id="pluck" type="button">Pluck</button>
+    </div>
+    <div class="facts">
+      <div aria-live="polite"><p id="note"></p><p id="ratio"></p></div>
+      <div>
+        <h2>The waves inside that note</h2>
+        <p>One pluck sets off many waves at once: one hump, two humps, three. Tap a wave to silence it.</p>
+        <div id="waves" role="group" aria-label="Waves in the note"></div>
+      </div>
+    </div>
+  </section>
+  <section class="finds"><div class="wrap"><h2>Things to find</h2><ul class="quests"></ul></div></section>
+  <section class="home-again"><div class="wrap">
+    <div><h2>Find it on a real string</h2><p>Stretch a rubber band around a baking tin, or borrow a guitar. Measure the string, press at exactly half, and listen. Then try two thirds. The ruler and your ear will agree.</p></div>
+    <div><h2>A question to ask aloud</h2><p>“Why do the frets on a guitar get closer together as you go up?” Let people guess, then measure. Each fret takes away the same fraction of what’s left, never the same number of centimetres.</p></div>
+  </div></section>
+</main>
+<footer class="foot"></footer>
+<script type="module" src="room.js"></script>
+</body>
+</html>
