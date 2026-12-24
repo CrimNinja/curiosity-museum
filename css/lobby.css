@@ -1,0 +1,38 @@
+.house { background: var(--turquoise); position: relative; }
+/* Clay roof tiles, seen end-on */
+.eaves {
+  height: 58px; background:
+    radial-gradient(circle at 50% 0, #c9563a 0 13px, #8a2c1a 13.5px 17px, transparent 17.5px) 0 34px / 36px 24px repeat-x,
+    radial-gradient(circle at 50% 0, #b84a30 0 13px, #7c2514 13.5px 17px, transparent 17.5px) 18px 17px / 36px 24px repeat-x,
+    linear-gradient(#a53d26 0 36px, transparent 36px);
+}
+.house header { padding: clamp(18px, 3vw, 36px) 0 clamp(20px, 3vw, 34px); display: grid; gap: 8px; }
+.house h1 { font-size: clamp(40px, 7.4vw, 88px); font-stretch: 125%; letter-spacing: -.015em; }
+.house header p { font-size: 20px; }
+.doors { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 28px clamp(24px, 5vw, 72px); align-items: end; }
+.doors a { text-decoration: none; display: grid; gap: 14px; }
+.doors .label { display: grid; gap: 2px; align-self: start; min-height: 5.4em; align-content: end; }
+.doors .label b { font-size: 24px; font-weight: 800; font-stretch: 112%; line-height: 1.1; }
+.doors a:hover b { text-decoration: underline; text-decoration-thickness: 3px; }
+.doors svg { width: 100%; transition: translate .2s; }
+.doors .glow { opacity: .2; transition: opacity .2s; }
+.doors a:hover .glow, .doors a:focus-visible .glow { opacity: 0; }
+.floor { background: var(--oxide); border-top: 14px solid var(--oxide-deep); padding: 26px 0 34px; overflow: hidden; }
+.floor svg { width: max(100%, 900px); height: auto; max-width: none; margin-left: 50%; translate: -50% 0; }
+.floor path { fill: none; stroke: var(--lime); stroke-width: 5; stroke-linejoin: round; }
+.floor circle { fill: var(--marigold); }
+@media (prefers-reduced-motion: no-preference) {
+  .floor path { stroke-dasharray: 1; animation: pour 7s ease-in-out both; }
+  @keyframes pour { from { stroke-dashoffset: 1; } }
+}
+.ticket-area { background: var(--marigold); padding: clamp(32px, 5vw, 64px) 0; }
+.ticket { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.7fr); gap: 28px 60px; align-items: center; }
+.ticket > div:first-child { display: grid; gap: 12px; justify-items: start; }
+#stamps { background: var(--lime); border-radius: 14px; padding: 8px 26px;
+  mask: radial-gradient(circle 9px at 0 50%, #0000 98%, #000) 0 0 / 51% 30px repeat-y, radial-gradient(circle 9px at 100% 50%, #0000 98%, #000) 100% 0 / 51% 30px repeat-y; }
+#stamps a { display: flex; flex-wrap: wrap; gap: 8px 20px; align-items: center; justify-content: space-between; padding: 14px 0; text-decoration: none; }
+#stamps a + a { border-top: 2px dashed #2a142040; }
+#stamps b { font-size: 19px; }
+#stamps .set { display: flex; gap: 8px; }
+#stamps .stamp { width: 40px; height: 40px; }
+@media (max-width: 760px) { .ticket { grid-template-columns: minmax(0, 1fr); } .doors .label { min-height: 0; } #stamps { padding: 8px 20px; } }

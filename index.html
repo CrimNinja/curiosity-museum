@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Curiosity museum</title>
+<meta name="description" content="A museum where everything is meant to be touched. Learn knots from kolams, probability from cursed dice and sound from a guitar string.">
+<link rel="icon" href="favicon.svg">
+<link rel="stylesheet" href="css/museum.css">
+<link rel="stylesheet" href="css/lobby.css">
+</head>
+<body>
+<a class="skip" href="#rooms">Skip to the rooms</a>
+<main>
+  <section class="house">
+    <div class="eaves" aria-hidden="true"></div>
+    <div class="wrap">
+      <header>
+        <h1>Curiosity museum</h1>
+        <p>Everything here is meant to be touched. Choose a door and play; the explanation comes after.</p>
+      </header>
+      <nav id="rooms" class="doors" aria-label="Rooms"></nav>
+    </div>
+    <div class="floor"><svg id="threshold" role="img" aria-label="A white kolam drawn across a red floor"></svg></div>
+  </section>
+  <section class="ticket-area">
+    <div class="wrap ticket">
+      <div>
+        <h2>Your ticket</h2>
+        <p id="tally"></p>
+        <button id="fresh" class="ghost" type="button">Start a fresh ticket</button>
+      </div>
+      <div id="stamps"></div>
+    </div>
+  </section>
+</main>
+<footer class="foot"><div class="wrap"><span>Bring someone. Every room ends with something to try together, away from the screen.</span></div></footer>
+<script type="module" src="js/lobby.js"></script>
+</body>
+</html>
