@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The cursed dice · Curiosity museum</title>
+<meta name="description" content="Play four dice with no best die, then catch the one that lies.">
+<link rel="icon" href="../../favicon.svg">
+<link rel="stylesheet" href="../../css/museum.css">
+<link rel="stylesheet" href="room.css">
+</head>
+<body>
+<header class="sign"></header>
+<main>
+  <section class="exhibit wrap">
+    <div class="intro">
+      <h1>The cursed dice</h1>
+      <p>Four odd dice. You take one, the house takes another, and the higher roll wins. Choose whichever looks best to you.</p>
+    </div>
+    <div class="play">
+      <div class="arena">
+        <div class="picks" id="picks" role="group" aria-label="Choose your die"></div>
+        <div class="table">
+          <div class="seat"><b id="you-name"></b><div id="you-die"></div><span id="you-wins" class="wins"></span></div>
+          <div class="seat house"><b id="house-name"></b><div id="house-die"></div><span id="house-wins" class="wins"></span></div>
+          <div class="share" aria-hidden="true"><i id="share"></i></div>
+          <p id="verdict" aria-live="polite"></p>
+        </div>
+        <div class="row">
+          <button id="roll1" type="button">Roll once</button>
+          <button id="roll100" type="button">Roll 100 times</button>
+          <button id="order" type="button" aria-pressed="false">Make the house choose first</button>
+        </div>
+      </div>
+      <figure class="ring">
+        <svg id="ring" viewBox="0 0 400 400" role="img" aria-labelledby="ring-text"></svg>
+        <figcaption id="ring-text"></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="liar"><div class="wrap">
+    <div class="intro">
+      <h2>One of these is lying</h2>
+      <p>Two of these dice are fair. One is weighted, and shows a six twice as often as it should. Roll as much as you like, then accuse one.</p>
+    </div>
+    <div id="suspects"></div>
+    <div class="row under">
+      <button id="new-liar" type="button" class="ghost">Three new dice</button>
+      <button id="scales" type="button" aria-pressed="false">Ask the detective</button>
+      <p id="case" aria-live="polite"></p>
+    </div>
+  </div></section>
+
+  <section class="forge"><div class="wrap">
+    <div class="intro">
+      <h2>Forge your own</h2>
+      <p>Tap a face to change its spots. Spend exactly 18 spots, the same as the Toad and the Viper.</p>
+    </div>
+    <div class="bench">
+      <div><div id="faces" role="group" aria-label="Faces of your die"></div><p id="spots" aria-live="polite"></p></div>
+      <div id="odds"></div>
+    </div>
+  </div></section>
+
+  <section class="finds"><div class="wrap"><h2>Things to find</h2><ul class="quests"></ul></div></section>
+  <section class="home-again"><div class="wrap">
+    <div><h2>Curse some dice at home</h2><p>Put stickers on four ordinary dice: 4 4 4 4 0 0, then 3 3 3 3 3 3, then 6 6 2 2 2 2, then 5 5 5 1 1 1. Politely let your guest choose first. First to ten wins the last biscuit.</p></div>
+    <div><h2>A question to ask aloud</h2><p>“If A usually beats B, and B usually beats C, must A usually beat C?” Ask before the dice come out, and again after. Then hunt for other places it fails: rock paper scissors, football teams, elections.</p></div>
+  </div></section>
+</main>
+<footer class="foot"></footer>
+<script type="module" src="room.js"></script>
+</body>
+</html>
